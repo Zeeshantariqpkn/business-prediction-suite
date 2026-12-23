@@ -1,0 +1,153 @@
+{
+  "rows": 65206,
+  "train_rows": 55425,
+  "test_rows": 9781,
+  "test_from": "2016-01-25",
+  "test_to": "2016-04-20",
+  "validation": {
+    "Baseline (largest department)": {
+      "accuracy": 0.25968714855331765,
+      "macro_f1": 0.05890059944113998
+    },
+    "Naive Bayes": {
+      "accuracy": 0.8448011450771905,
+      "macro_f1": 0.8117278262986526
+    },
+    "Logistic regression": {
+      "accuracy": 0.863919844596667,
+      "macro_f1": 0.8434317085414398
+    },
+    "Logistic regression (balanced)": {
+      "accuracy": 0.8577855025048563,
+      "macro_f1": 0.8398600037417151
+    }
+  },
+  "chosen": "Logistic regression",
+  "test": {
+    "accuracy": 0.8636131274920765,
+    "macro_f1": 0.8409566984549716,
+    "baseline_accuracy": 0.25120130865964624
+  },
+  "per_department_f1": {
+    "Bank accounts & transfers": 0.855,
+    "Cards": 0.844,
+    "Consumer loans": 0.715,
+    "Credit reporting": 0.866,
+    "Debt collection": 0.851,
+    "Mortgages": 0.935,
+    "Student loans": 0.822
+  },
+  "human_review": [
+    {
+      "threshold": 0,
+      "auto_routed": 1.0,
+      "accuracy_when_routed": 0.8636131274920765
+    },
+    {
+      "threshold": 0.4,
+      "auto_routed": 0.967181269808813,
+      "accuracy_when_routed": 0.8792811839323468
+    },
+    {
+      "threshold": 0.5,
+      "auto_routed": 0.920355791841325,
+      "accuracy_when_routed": 0.8974672295045546
+    },
+    {
+      "threshold": 0.6,
+      "auto_routed": 0.8572743073305388,
+      "accuracy_when_routed": 0.9161598091830649
+    },
+    {
+      "threshold": 0.7,
+      "auto_routed": 0.7875472855536244,
+      "accuracy_when_routed": 0.9353498636894716
+    },
+    {
+      "threshold": 0.8,
+      "auto_routed": 0.6995194765361415,
+      "accuracy_when_routed": 0.9516223326512716
+    },
+    {
+      "threshold": 0.9,
+      "auto_routed": 0.5630303649933545,
+      "accuracy_when_routed": 0.9678590884329036
+    }
+  ],
+  "confusion": {
+    "labels": [
+      "Bank accounts & transfers",
+      "Cards",
+      "Consumer loans",
+      "Credit reporting",
+      "Debt collection",
+      "Mortgages",
+      "Student loans"
+    ],
+    "matrix": [
+      [
+        811,
+        79,
+        8,
+        10,
+        28,
+        23,
+        0
+      ],
+      [
+        61,
+        1150,
+        9,
+        40,
+        66,
+        15,
+        1
+      ],
+      [
+        14,
+        31,
+        417,
+        40,
+        103,
+        35,
+        2
+      ],
+      [
+        12,
+        52,
+        20,
+        1663,
+        135,
+        39,
+        5
+      ],
+      [
+        13,
+        62,
+        52,
+        130,
+        2116,
+        58,
+        26
+      ],
+      [
+        25,
+        9,
+        15,
+        23,
+        42,
+        2094,
+        0
+      ],
+      [
+        3,
+        0,
+        4,
+        8,
+        28,
+        8,
+        196
+      ]
+    ]
+  }
+}

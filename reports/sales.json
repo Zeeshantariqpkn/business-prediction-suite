@@ -1,0 +1,32 @@
+{
+  "products": 200,
+  "weeks": 104,
+  "first_week": "2009-12-07",
+  "last_week": "2011-11-28",
+  "test_weeks": 12,
+  "test_wape": {
+    "Same week last year": 0.9183222194720673,
+    "Average of last 4 weeks": 0.5795784619192522,
+    "Gradient boosting": 0.5392866334857765
+  },
+  "bias": {
+    "Gradient boosting": -0.20110290147782894,
+    "Average of last 4 weeks": -0.10749566850603498
+  },
+  "share_below_top_of_range": 0.9129166666666667,
+  "share_inside_range": 0.76625,
+  "by_period": {
+    "2011-09-05": {
+      "model": 0.5472411081822446,
+      "last_4": 0.5637973751171823
+    },
+    "2011-10-03": {
+      "model": 0.5775842693356651,
+      "last_4": 0.6525200758886489
+    },
+    "2011-10-31": {
+      "model": 0.5005743949727934,
+      "last_4": 0.533201409382063
+    }
+  }
+}
