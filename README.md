@@ -2,6 +2,8 @@
 
 Three supervised machine learning models for everyday business decisions, in one Streamlit app.
 
+**Live demo: [zeeshan-business-prediction.streamlit.app](https://zeeshan-business-prediction.streamlit.app)**
+
 ![Complaint routing page](docs/complaints.png)
 
 | Module | Question | Type | Result on later, unseen dates | Simple baseline |
